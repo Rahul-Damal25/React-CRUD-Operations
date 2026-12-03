@@ -1,0 +1,110 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.signin-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #fdb207;
+  padding: 20px;
+}
+
+.signin-card {
+  width: 100%;
+  max-width: 495px;
+  min-height: 480px;
+  background: #ffffff;
+  border-radius: 22px 22px 22px 22px;
+  padding: 48px 32px 35px;
+  position: relative;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.12);
+}
+
+.top-line {
+  position: absolute;
+  top: 0;
+  left: 65px;
+  width: 6px;
+  height: 7px;
+  /* background: #ffb000; */
+}
+
+.signin-card h2 {
+  text-align: center;
+  font-size: 23px;
+  font-weight: 700;
+  margin-bottom: 10px;
+  color: #111;
+}
+
+.signin-subtitle {
+  text-align: center;
+  color: #888;
+  /* color: #ffad00; */
+  font-size: 15px;
+  margin-bottom: 52px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 22px;
+}
+
+.form-group label {
+  font-size: 15px;
+  color: #777;
+
+  margin-bottom: 9px;
+}
+
+.form-group input {
+  width: 100%;
+  height: 46px;
+  padding: 12px 15px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  outline: none;
+  font-size: 14px;
+}
+
+.form-group input:focus {
+  border-color: orange;
+}
+
+.form-group input::placeholder {
+  color: #ccc;
+}
+
+.signin-card button {
+  width: 100%;
+  height: 47px;
+  margin-top: 9px;
+  background: #ffad00;
+  border: none;
+  border-radius: 5px;
+  color: white;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.signin-card button:hover {
+  background: #f39c00;
+}
+
+.forgot-password {
+  text-align: center;
+  margin-top: 28px;
+  color: #888;
+  font-size: 15px;
+}
+
+.forgot-password span {
+  color: #ffad00;
+  text-decoration: underline;
+  cursor: pointer;
+}
