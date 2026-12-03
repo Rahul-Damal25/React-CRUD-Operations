@@ -1,5 +1,6 @@
 import { Outlet } from "react-router-dom";
 import Sidebar from "./sidebar";
+import Home from "../pages/Home";
 
 
 function Dashboard(){
@@ -9,9 +10,11 @@ function Dashboard(){
         <div style={{ display: "flex", minHeight: "100vh",background: "#f4f5f7"}}>
             <Sidebar/>
 
-            <div style={{flex:'1',padding:'30px',minWidth:'0'}}>
+            <div>
                 <Outlet/>
             </div>
+
+            <Home/>
         </div>
         
         </>
