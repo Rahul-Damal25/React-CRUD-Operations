@@ -36,8 +36,8 @@ function Sidebar(){
             <div className="sidebar-menu">
 
                 <NavLink to={"/home"}> <FaHome/>Home </NavLink>
+                 <NavLink to={"/students"}><MdOutlineDescription/> Students</NavLink>
                 <NavLink to={"/payment"}><MdOutlinePayment/> Payment</NavLink>
-                <NavLink to={"/history"}><MdOutlineDescription/> History</NavLink>
                 <NavLink to={"/status"}><IoStatsChartSharp/>  Status</NavLink>
             </div>
 

@@ -1,0 +1,90 @@
+
+.student-page {
+  width: 100%;
+  min-height: 100vh;
+  padding: 20px;
+  background: #f7f7f7;
+  font-family: Arial, sans-serif;
+}
+
+/* Header */
+
+.student-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 15px;
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.student-header h2 {
+  font-size: 20px;
+  font-weight: 600;
+  margin: 0;
+  color: #222;
+}
+
+/* Add Button */
+
+.add-student-btn {
+  background: #ffad00;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 5px;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.add-student-btn:hover {
+  background: #e99b00;
+}
+
+/* Table */
+
+.student-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0 8px;
+  margin-top: 5px;
+}
+
+.student-table thead th {
+  color: #999;
+  font-size: 12px;
+  font-weight: 400;
+  padding: 12px 10px;
+  text-align: left;
+}
+
+.student-table tbody tr {
+  background: white;
+}
+
+.student-table tbody td {
+  padding: 10px;
+  font-size: 13px;
+  color: #333;
+}
+
+.student-table tbody tr td:first-child {
+  border-radius: 7px 0 0 7px;
+}
+
+.student-table tbody tr td:last-child {
+  border-radius: 0 7px 7px 0;
+}
+
+.student-table tbody tr:hover {
+  background: #fffaf0;
+}
+
+/* Image */
+
+.student-img {
+  width: 42px;
+  height: 42px;
+  object-fit: cover;
+  border-radius: 7px;
+  display: block;
+}

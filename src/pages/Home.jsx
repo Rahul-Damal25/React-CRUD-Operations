@@ -8,63 +8,69 @@ import { GoBell } from "react-icons/go";
 import "./Home.css";
 
 function Home() {
-  const { students } = useContext(myContext);
+  const { student } = useContext(myContext);
 
   const dashboardData = [
     {
       id: 1,
       title: "Students",
-      // count : students.length,
+      count: student.length,
       icon: <PiStudent />,
-      color: "student-card"
+      color: "student-card",
     },
     {
       id: 2,
       title: "Course",
       count: 13,
       icon: <FaRegBookmark />,
-       color: "course-card"
+      color: "course-card",
     },
     {
       id: 3,
       title: "Payments",
       count: "INR 554 423",
       icon: <FaDollarSign />,
-        color: "payment-card"
+      color: "payment-card",
     },
     {
       id: 4,
       title: "Users",
       count: 3,
       icon: <MdPersonOutline />,
-       color: "user-card"
+      color: "user-card",
     },
   ];
 
   return (
     <>
-      <div className="home-container">
+     
+       <div className="home-container">
         <div className="home-header">
           <div className="search-box">
             <input type="text" placeholder="Search..." />
             <span>⌕</span>
           </div>
-          <span className="notification"><GoBell/></span>
+          <span className="notification">
+            <GoBell />
+          </span>
         </div>
 
         <div className="dashboard-cards">
           {dashboardData.map((item) => {
             return (
-              <div className={`dashboard-card ${item.color}`} key={item.id}>
-                <div className="card-icon">{item.icon}</div>
-                <p>{item.title}</p>
+              <>
+                <div className={`dashboard-card ${item.color}`} key={item.id}>
+                  <div className="card-icon">{item.icon}</div>
+                  <p>{item.title}</p>
 
-                <h2>{item.count}</h2>
-              </div>
+                  <h2>{item.count}</h2>
+                </div>
+              </>
             );
           })}
         </div>
       </div>
+     
     </>
   );
 }
