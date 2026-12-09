@@ -35,13 +35,13 @@ function Sidebar(){
 
             <div className="sidebar-menu">
 
-                <NavLink to={"/home"}> <FaHome/>Home </NavLink>
-                 <NavLink to={"/students"}><MdOutlineDescription/> Students</NavLink>
-                <NavLink to={"/payment"}><MdOutlinePayment/> Payment</NavLink>
-                <NavLink to={"/status"}><IoStatsChartSharp/>  Status</NavLink>
+                <NavLink to={"/home"}> <FaHome style={{marginRight:'9px'}}/>Home </NavLink>
+                 <NavLink to={"/students"}><MdOutlineDescription style={{marginRight:'9px'}}/> Students</NavLink>
+                <NavLink to={"/"}><MdOutlinePayment style={{marginRight:'9px'}}/> Courses</NavLink>
+                <NavLink to={"/"}><IoStatsChartSharp style={{marginRight:'9px'}}/>  Status</NavLink>
             </div>
 
-            <button className="button" onClick={logout}><FaArrowRightFromBracket/> Logout</button>
+            <button className="button" onClick={logout}><FaArrowRightFromBracket style={{marginRight:'9px'}}/> Logout</button>
 
         </div>
         

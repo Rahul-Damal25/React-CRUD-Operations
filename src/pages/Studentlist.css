@@ -5,6 +5,7 @@
   padding: 20px;
   background: #f7f7f7;
   font-family: Arial, sans-serif;
+    /* background-color: #B4DEBD; */
 }
 
 /* Header */
@@ -41,13 +42,22 @@
 }
 
 /* Table */
-
+.table-container{
+  height: 83vh;
+  width: 100%;
+  overflow-y: auto;
+  overflow-x: hidden;
+}
 .student-table {
+
   width: 100%;
   border-collapse: separate;
   border-spacing: 0 8px;
   margin-top: 5px;
+
+ 
 }
+
 
 .student-table thead th {
   color: #999;
@@ -79,7 +89,10 @@
   background: #fffaf0;
 }
 
-/* Image */
+.buttons{
+  display: flex;
+  justify-content: space-around;
+}
 
 .student-img {
   width: 42px;
@@ -87,4 +100,8 @@
   object-fit: cover;
   border-radius: 7px;
   display: block;
+}
+
+.form{
+  /* background-color: #8BDFDD; */
 }

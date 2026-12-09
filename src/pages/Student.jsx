@@ -44,6 +44,16 @@ function AddStudent(){
 
       <Form onSubmit={handleSubmit}>
 
+        <label>Student Name</label>
+        <input
+          type="text"
+          name="name"
+          value={student.name}
+          onChange={handleChange}
+          placeholder="Enter Student Name"
+          required
+        />
+
         <label>Student Image URL</label>
         <input
           type="url"
@@ -54,15 +64,7 @@ function AddStudent(){
           required
         />
 
-        <label>Student Name</label>
-        <input
-          type="text"
-          name="name"
-          value={student.name}
-          onChange={handleChange}
-          placeholder="Enter Student Name"
-          required
-        />
+        
 
         <label>Email</label>
         <input

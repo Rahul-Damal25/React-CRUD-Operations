@@ -99,7 +99,8 @@ function Studentlist() {
     </button>
   </div>
 
-  <table className="student-table">
+ <div className="table-container">
+   <table className="student-table">
     <thead>
       <tr>
         <th>Image</th>
@@ -107,7 +108,7 @@ function Studentlist() {
         <th>Email</th>
         <th>Phone</th>
         <th>Admission Date</th>
-        <th>Action</th>
+        <th style={{textAlign:'center'}}>Action</th>
       </tr>
     </thead>
 
@@ -127,13 +128,14 @@ function Studentlist() {
             <td>{item.email}</td>
             <td>{item.phone}</td>
             <td>{item.admissionDate}</td>
-            <td><Button variant="warning" size="sm" onClick={()=>handleEdit(item)} >Edit</Button><Button variant="danger" size="sm" className="ms-2" onClick={()=>deleteData(item.id)}>Delete</Button></td>
+            <td className="buttons"><Button variant="warning" size="sm" onClick={()=>handleEdit(item)} >Edit</Button><Button variant="danger" size="sm" className="ms-2" onClick={()=>deleteData(item.id)}>Delete</Button></td>
           </tr>
         );
       })}
     </tbody>
   </table>
   
+ </div>
 
         {/* add student */}
 
@@ -143,18 +145,9 @@ function Studentlist() {
         </Modal.Header>
         <Modal.Body>
 
-         <Form onSubmit={handleSubmit}>
+         <Form className="form" onSubmit={handleSubmit}>
 
-            <Form.Group className="mb-3">
-              <Form.Label>Student Image URL</Form.Label>
-              <Form.Control
-                type="text"
-                name="image"
-                value={formdata.image}
-                onChange={handleChange}
-                required
-              />
-            </Form.Group>
+         
 
             <Form.Group className="mb-3">
               <Form.Label>Student Name</Form.Label>
@@ -162,6 +155,17 @@ function Studentlist() {
                 type="text"
                 name="name"
                 value={formdata.name}
+                onChange={handleChange}
+                required
+              />
+            </Form.Group>
+
+               <Form.Group className="mb-3">
+              <Form.Label>Student Image URL</Form.Label>
+              <Form.Control
+                type="text"
+                name="image"
+                value={formdata.image}
                 onChange={handleChange}
                 required
               />

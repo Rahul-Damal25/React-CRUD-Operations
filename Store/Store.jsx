@@ -1,5 +1,6 @@
 import axios from "axios";
 import { createContext, useEffect, useState } from "react";
+
 import { toast, ToastContainer } from "react-toastify";
 
 export const myContext = createContext();
@@ -10,9 +11,9 @@ export function Provide({ children }) {
   const [login, setLogin] = useState(false);
 
   const [student, setStudent] = useState([]);
-  const [payment, setPayment] = useState([]);
-  const [history, setHistory] = useState([]);
-  const [status, setStatus] = useState([]);
+  // const [payment, setPayment] = useState([]);
+  // const [history, setHistory] = useState([]);
+  // const [status, setStatus] = useState([]);
 
   const API = "https://6af6ac38e844c7ff741b8c43.mockapi.io/student";
 
@@ -46,6 +47,7 @@ export function Provide({ children }) {
       await axios.put(`${API}/${id}`, updateData);
 
       getStudents();
+       toast.success("Updated Successfully");
     } catch (error) {
       console.log("error in update time");
     }
@@ -54,9 +56,8 @@ export function Provide({ children }) {
   async function deleteData(id) {
     try {
       await axios.delete(`${API}/${id}`);
-
-      alert("deleted succssfully");
       getStudents();
+      toast.success("Deleted Successfully");
     } catch (error) {
       console.log("error in delete time");
     }
@@ -70,14 +71,11 @@ export function Provide({ children }) {
           setAdmin,
           student,
           setStudent,
-          payment,
-          setPayment,
-          history,
-          setHistory,
+          
+         
           login,
           setLogin,
-          status,
-          setStatus,
+         
           addStudent,
           getStudents,
           deleteData,
